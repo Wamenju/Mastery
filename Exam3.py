@@ -4,5 +4,8 @@ c=int(input("enter a number of your choice :"))
 
 number=[a,b,c]
 
+Total= a+b+c
+print(f"sum of {number} is : {Total}")
+
 max_number=max(number)
 print(f"selected numbers are {number}, and from the selected number the largest is {max_number}")
